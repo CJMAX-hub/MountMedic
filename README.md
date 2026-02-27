@@ -1,4 +1,5 @@
 # MountMedic
+<img width="1590" height="1165" alt="image" src="https://github.com/user-attachments/assets/087726e6-d2a7-4faf-ba46-30d64b2791e6" />
 
 A lightweight GTK3 GUI tool for Linux to easily manage, mount, and repair stubborn drives. 
 
