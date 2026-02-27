@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=MountMedic
+Comment=Quickly fix and mount stubborn Linux and Windows drives
+Exec=/opt/MountMedic/mountmedic.py
+Icon=drive-harddisk
+Terminal=false
+Categories=System;Utility;
